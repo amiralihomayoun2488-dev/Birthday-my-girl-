@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday My Girl 🫠💖</title>
+<style>
+body{
+  margin:0;
+  font-family:Tahoma,Arial,sans-serif;
+  background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+  color:#5a1830;
+  text-align:center;
+}
+.container{max-width:700px;margin:auto;padding:25px 15px}
+.card{
+  background:#ffffffdd;
+  border-radius:25px;
+  padding:25px;
+  margin:20px 0;
+  box-shadow:0 10px 30px #7b294533;
+}
+h1{font-size:36px}
+p{font-size:18px;line-height:2}
+.heart{font-size:60px}
+#count{font-size:22px;font-weight:bold}
+img{
+  max-width:100%;
+  border-radius:20px;
+  margin-top:10px;
+}
+button{
+  border:0;
+  border-radius:20px;
+  padding:12px 25px;
+  background:#d6336c;
+  color:white;
+  font-size:17px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="card">
+<div class="heart">❤️</div>
+<h1>تولدت مبارک سما 🎂</h1>
+
+<p>
+روزی که با وجودت زندگیم قشنگ شد... 🫠💖
+</p>
+
+<div id="count"></div>
+</div>
+
+<div class="card">
+<h2>برای تو، سما 💌</h2>
+
+<p>
+سما جان، تولدت مبارک عشقم ❤️<br>
+امیدوارم همیشه بخندی و سال جدید زندگیت پر از
+اتفاق‌های قشنگ و لحظه‌های فراموش‌نشدنی باشه.
+<br>
+خیلی خوشحالم که توی زندگیمی 🥹💖
+</p>
+</div>
+
+<div class="card">
+<h2>یه خاطره برای همیشه 📸</h2>
+<p>
+اینجا عکس قشنگمون قرار می‌گیره ❤️
+</p>
+</div>
+
+<div class="card">
+<h2>آهنگ مخصوص تو 🎵</h2>
+<p>
+این قسمت بعداً آهنگمون رو می‌ذاریم.
+</p>
+</div>
+
+</div>
+
+<script>
+const birthday = new Date("2026-08-15T00:00:00");
+
+function countdown(){
+  const now = new Date();
+  const difference = birthday - now;
+  const box = document.getElementById("count");
+
+  if(difference <= 0){
+    box.innerHTML = "🎉 امروز روز توئه! تولدت مبارک سما ❤️";
+    return;
+  }
+
+  const days = Math.floor(difference / 86400000);
+  const hours = Math.floor(difference / 3600000) % 24;
+  const minutes = Math.floor(difference / 60000) % 60;
+  const seconds = Math.floor(difference / 1000) % 60;
+
+  box.innerHTML =
+  days + " روز " +
+  hours + " ساعت " +
+  minutes + " دقیقه " +
+  seconds + " ثانیه ❤️";
+}
+
+setInterval(countdown,1000);
+countdown();
+</script>
+
+</body>
+</html>
